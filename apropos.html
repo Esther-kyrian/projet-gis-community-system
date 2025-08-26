@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        /* Styles personnalisés pour la page */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #ffffff !important;
+            transition: all 0.5s ease;
+        }
+
+        .navbar.scrolled {
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Bannière sans image de fond, avec couleur bleu ciel */
+        .page-header {
+            background-color: #87CEEB; /* Sky Blue */
+            color: white;
+            padding: 200px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .page-title {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .page-subtitle {
+            font-size: 1.75rem;
+            font-weight: 300;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            color: #007bff;
+            font-weight: 700;
+        }
+        
+        .card-gcs {
+            border: none;
+            border-radius: 1rem;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card-gcs:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Pied de page avec couleur Sky Blue */
+        .footer {
+            background-color: #87CEEB; /* Sky Blue */
+            color: #212529; /* Couleur de texte sombre pour un meilleur contraste */
+            padding: 60px 0;
+        }
+
+        .footer a {
+            color: #212529;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: #007bff;
+        }
+
+        .footer h5 {
+            color: #212529;
+            margin-bottom: 20px;
+        }
+
+        .footer .text-muted {
+            color: #212529 !important;
+            opacity: 0.8;
+        }
+
+        /* Icônes du pied de page en blanc */
+        .social-icons a {
+            font-size: 1.8rem;
+            margin-right: 15px;
+            transition: transform 0.3s ease, color 0.3s ease;
+            color: #ffffff; /* Icônes en blanc */
+        }
+        
+        .social-icons a:hover {
+            transform: translateY(-5px);
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm animate__animated animate__fadeInDown">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/logo.png" class="me-2 rounded-circle border border-primary">
+                <span class="fw-bold">GCS</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipe.html">Équipe</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="apropos.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm d-none d-lg-block ms-3 animate__animated animate__pulse animate__infinite" href="contact.html">Contactez-nous</a>
+            </div>
+        </div>
+    </nav>
+
+    <div id="apropos" class="page-container active">
+        <div class="page-header animate__animated animate__fadeIn">
+            <div class="container">
+                <h1 class="page-title animate__animated animate__fadeInDown">Notre Histoire</h1>
+                <p class="page-subtitle animate__animated animate__fadeInDown animate__delay-1s">Découvrez notre histoire, nos valeurs et notre engagement</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 mb-4 mb-lg-0 animate__animated animate__fadeInLeft">
+                        <img src="ABOUT.jpg" alt="Notre Mission" class="img-fluid rounded-3 shadow-lg">
+                    </div>
+                    <div class="col-lg-6 animate__animated animate__fadeInRight">
+                        <h2 class="section-title text-start mb-4">Notre Mission</h2>
+                        <p class="lead">
+                            Notre mission est de transformer les idées en réalité digitale en offrant des services numériques de pointe.
+                            Nous nous engageons à fournir des solutions innovantes, performantes et évolutives qui aident nos clients à atteindre leurs objectifs commerciaux et à se démarquer.
+                            Nous proposons un éventail de services, allant de la création de sites web et d'applications mobiles à la gestion de l'infrastructure numérique.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <div class="container">
+                <h2 class="section-title text-center mb-5 animate__animated animate__zoomIn">Notre histoire</h2>
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-4 mb-2 mb-lg-0 animate__animated animate__fadeInLeft animate__delay-1s">
+                        <img src="515492330_668988179520502_454106134763259287_n.jpg" alt="Louboundzi Giscard, CEO" class="img-fluid rounded-3 shadow-lg">
+                    </div>
+                    <div class="col-lg-6 animate__animated animate__fadeInRight animate__delay-1s">
+                        <h3 class="fw-bold mb-3">le visionnaire derrière GCS</h3>
+                        <p class="text-muted">
+                            À la tête de GIS Community System , se trouve notre CEO visionnaire, Louboundzi Giscard. Avec une passion pour la technologie , il a fondé GCS dans le but de combler le fossé  des solutions numériques pratiques pour les entreprises.
+                        </p>
+                        <p class="text-muted">
+           GCS est devenu un géant du numérique offrant une gamme complète de services, notamment la création de sites web, le développement d'applications mobiles et logicielles, le conseil en SIG, et l'analyse de données. Son leadership et son engagement envers l'innovation continuent de faire de GCS un partenaire de confiance pour la transformation digitale.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title text-center mb-5 animate__animated animate__zoomIn">Nos Valeurs</h2>
+                <div class="row g-4 text-center">
+                    <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-1s">
+                        <div class="card card-gcs h-100 p-4">
+                            <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Intégrité</h5>
+                            <p class="card-text text-muted">Nous agissons avec honnêteté et transparence dans toutes nos interactions.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-1-5s">
+                        <div class="card card-gcs h-100 p-4">
+                            <i class="fas fa-lightbulb fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Innovation</h5>
+                            <p class="card-text text-muted">Nous repoussons constamment les limites pour offrir des solutions de pointe.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="card card-gcs h-100 p-4">
+                            <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">Collaboration</h5>
+                            <p class="card-text text-muted">Nous travaillons main dans la main avec nos clients pour garantir leur succès.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer animate__animated animate__fadeInUp">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5>gis Community System</h5>
+                    <p class="text-muted">Des solutions numériques pour un monde plus intelligent.</p>
+                </div>
+                <div class="col-md-2">
+                    <h5>Navigation</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="apropos.html">À Propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Cameroun, Douala-Ndogsimbi</li>
+                        <li><i class="fas fa-envelope me-2"></i>talianelouboundzi@gmail.com</li>
+                        <li><i class="fas fa-phone me-2"></i>+237 652120631</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Suivez-nous</h5>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center text-muted">
+                <p class="mb-0">© 2025 GIS Community System. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Changement de la navbar au défilement
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
